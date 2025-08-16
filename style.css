@@ -1,0 +1,247 @@
+/* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0a192f;
+  color: #ccd6f6;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* ---------- Navbar ---------- */
+header {
+  background: #0d2538;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem; /* spacing from left & right */
+}
+
+nav h1 {
+  font-size: 1.8rem;
+  color: #64ffda;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+nav h1:hover {
+  color: #00f7ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ccd6f6;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+nav ul li a:hover {
+  color: #64ffda;
+  border-bottom: 2px solid #64ffda;
+  padding-bottom: 5px;
+}
+
+/* ---------- Main Section ---------- */
+#main {
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+#main .myimg {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #64ffda;
+  margin-bottom: 1.5rem;
+  transition: transform 0.4s ease-in-out;
+}
+#main .myimg:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+#main h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #64ffda;
+}
+
+#main p {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #64ffda;
+  color: #64ffda;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+.btn:hover {
+  background: #64ffda;
+  color: #0a192f;
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px #64ffda;
+}
+
+/* ---------- Section Titles ---------- */
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.head {
+  font-size: 2rem;
+  color: #64ffda;
+  margin-bottom: 2rem;
+  position: relative;
+}
+.head::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #64ffda;
+  margin: 10px auto;
+  border-radius: 3px;
+}
+
+/* ---------- Skills Section ---------- */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem; /* horizontal & vertical spacing */
+  margin-bottom: 2rem; /* extra vertical spacing between rows */
+}
+
+.project-card {
+  background: #112240;
+  padding: 1rem;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(100, 255, 218, 0.3);
+}
+
+.skills {
+  width: 80px;
+  height: 80px;
+  transition: transform 0.3s;
+}
+.skills:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* ---------- Projects Section ---------- */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; /* horizontal & vertical spacing */
+  justify-content: center;
+  margin-bottom: 2rem; /* spacing between project rows */
+}
+
+.projectcontainer {
+  background: #112240;
+  padding: 1.5rem;
+  border-radius: 15px;
+  width: 300px;
+  text-align: left;
+  transition: all 0.3s;
+}
+.projectcontainer:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(100, 255, 218, 0.3);
+}
+
+.project-img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  transition: transform 0.3s;
+}
+.projectcontainer:hover .project-img {
+  transform: scale(1.05);
+}
+
+/* ---------- Contact ---------- */
+#contact p {
+  margin: 0.5rem 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #0d2538;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  color: #8892b0;
+}
+footer p {
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 992px) {
+  nav ul {
+    gap: 1rem;
+  }
+
+  .projectcontainer {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  nav .container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .projectcontainer {
+    width: 100%;
+  }
+
+  #main h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #main .myimg {
+    width: 140px;
+    height: 140px;
+  }
+
+  nav h1 {
+    font-size: 1.5rem;
+  }
+
+  .head {
+    font-size: 1.6rem;
+  }
+}
